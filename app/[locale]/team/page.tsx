@@ -287,11 +287,11 @@ export default function TeamPage() {
                       className="h-10 w-auto"
                       priority
                     />
-                    <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+                    <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
                   </Link>
         
                   {/* desktop links */}
-                  <div className="hidden md:flex space-x-6 items-center">
+                  <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
                     <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
                     <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
                     <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -333,7 +333,7 @@ export default function TeamPage() {
                 </div>
         
                 {/* mobile dropdown */}
-                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
                   <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
                   <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
                   <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -354,11 +354,11 @@ export default function TeamPage() {
 
     {/* Page Title */}
     <div className="text-center mb-16">
-      <h1 className="text-4xl md:text-5xl font-bold text-gray-800">
+      <h1 className="text-4xl md:text-5xl font-bold text-gray-800 font-prata">
         {teamT("title")}
       </h1>
 
-      <p className="text-gray-600 mt-4 text-lg">
+      <p className="text-gray-600 mt-4 text-lg font-prata">
         {teamT("description")}
       </p>
     </div>
@@ -366,12 +366,12 @@ export default function TeamPage() {
     {/* Team Captain */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.teamcaptain")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("teamcaptain")}
       </div>
     </div>
@@ -379,12 +379,12 @@ export default function TeamPage() {
     {/* Business */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.business")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("business")}
       </div>
     </div>
@@ -392,12 +392,12 @@ export default function TeamPage() {
     {/* Mechanical */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.mechanical")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("mechanical")}
       </div>
     </div>
@@ -405,12 +405,12 @@ export default function TeamPage() {
     {/* Control Systems */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.control")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("control")}
       </div>
     </div>
@@ -418,12 +418,12 @@ export default function TeamPage() {
     {/* Power Systems */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.power")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("power")}
       </div>
     </div>
@@ -431,12 +431,12 @@ export default function TeamPage() {
     {/* Aerodynamics */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.aero")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("aero")}
       </div>
     </div>
@@ -444,12 +444,12 @@ export default function TeamPage() {
     {/* Sustainability */}
     <div className="mb-20">
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.sustainability")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("sustainability")}
       </div>
     </div>
@@ -457,12 +457,12 @@ export default function TeamPage() {
     {/* Webmaster */}
     <div>
       <div className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg mb-10 text-center">
-        <h2 className="text-3xl font-bold">
+        <h2 className="text-3xl font-bold font-prata">
           {teamT("sections.web")}
         </h2>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-10">
+      <div className="flex flex-wrap justify-center gap-10 font-prata">
         {renderTeam("web")}
       </div>
     </div>
@@ -489,32 +489,32 @@ export default function TeamPage() {
   
         {/* Middle: Contact links */}
         <div className="flex flex-col items-center text-center">
-          <h3 className="text-lg font-bold text-black mb-3">
+          <h3 className="text-lg font-bold text-black mb-3 font-prata">
             {footer("contactUs")}
           </h3>
   
           <div className="flex flex-col gap-2 text-black">
             <a
               href="mailto:contact@utwind.com"
-              className="hover:text-blue-700 transition"
+              className="hover:text-blue-700 transition font-prata"
             >
-              <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+              <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
               contact@utwind.com
             </a>
   
             <a
               href="mailto:sponsorships@utwind.skule.ca"
-              className="hover:text-blue-700 transition"
+              className="hover:text-blue-700 transition font-prata"
             >
-              <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+              <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
               sponsorships@utwind.skule.ca
             </a>
   
             <a
               href="mailto:operations@utwind.skule.ca"
-              className="hover:text-blue-700 transition"
+              className="hover:text-blue-700 transition font-prata"
             >
-              <span className="font-semibold">{footer("operations")}:</span>{" "}
+              <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
               operations@utwind.skule.ca
             </a>
           </div>
@@ -559,7 +559,7 @@ export default function TeamPage() {
   
         {/* Right: Copyright */}
         <div className="flex justify-center md:justify-end">
-          <p className="text-sm text-black">
+          <p className="text-sm text-black font-prata">
             &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
           </p>
         </div>

@@ -57,11 +57,11 @@ export default function CompetitionPage() {
                       className="h-10 w-auto"
                       priority
                     />
-                    <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+                    <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
                   </Link>
         
                   {/* desktop links */}
-                  <div className="hidden md:flex space-x-6 items-center">
+                  <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
                     <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
                     <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
                     <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -103,7 +103,7 @@ export default function CompetitionPage() {
                 </div>
         
                 {/* mobile dropdown */}
-                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
                   <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
                   <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
                   <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -130,7 +130,7 @@ export default function CompetitionPage() {
     style={{
       backgroundImage:
         "url('/images/2025-2026 Gallery/20260709_143112(0).jpg')",
-      backgroundPosition: "center 85%",
+      backgroundPosition: "50% 80%",
     }}
   />
 
@@ -138,8 +138,11 @@ export default function CompetitionPage() {
   <div className="absolute inset-0 bg-black/60" />
 
   {/* Title */}
-  <div className="relative z-10 max-w-5xl mx-auto text-center px-6">
-    <h2 className="text-6xl font-bold text-white">
+  <div className="relative z-10 max-w-cover mx-auto text-center px-6"
+  data-aos="fade-up"
+      data-aos-duration="1500"
+      data-aos-delay="0">
+    <h2 className="text-6xl font-bold text-white font-prata">
       {competition("title")}
     </h2>
   </div>
@@ -154,15 +157,15 @@ export default function CompetitionPage() {
   <div className="max-w-6xl mx-auto px-6 relative">
 
     {/* Intro */}
-    <div className="max-w-5xl mx-auto text-center mb-20">
-      <p className="text-2xl text-gray-700 leading-relaxed">
+    <div className="max-w-5xl mx-auto text-center mb-20 ">
+      <p className="text-2xl text-gray-700 leading-relaxed font-prata text-lg">
         {competition("intro.beforeLink")}{" "}
 
         <a
           href="https://www.hanze.nl/en/research/centres/entrance-centre-of-expertise-energy/projects/international-small-wind-turbine-contest-iswtc"
           target="_blank"
           rel="noreferrer"
-          className="text-indigo-700 font-semibold hover:underline"
+          className="text-indigo-700 font-semibold hover:underline font-prata text-lg"
         >
           International Small Wind Turbine Contest (ISWTC)
         </a>{" "}
@@ -172,7 +175,7 @@ export default function CompetitionPage() {
     </div>
 
     {/* History title */}
-    <h2 className="text-4xl font-bold text-center text-gray-800 mb-12">
+    <h2 className="text-4xl font-bold text-center text-gray-800 mb-12 font-prata">
       {competition("historyTitle")}
     </h2>
 
@@ -187,11 +190,11 @@ export default function CompetitionPage() {
             <div className="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-indigo-600 rounded-full border-4 border-white shadow-md z-10 hidden lg:block" />
 
             <div className="lg:w-1/2 lg:pl-10 text-center mb-8 lg:mb-0">
-              <h3 className="text-6xl font-semibold text-indigo-700 mb-4">
+              <h3 className="text-6xl font-semibold text-indigo-700 mb-4 font-prata">
                 2026
               </h3>
 
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-gray-700 text-lg leading-relaxed font-prata">
                 {competition("history.2026.description")}
               </p>
             </div>
@@ -205,7 +208,7 @@ export default function CompetitionPage() {
                 className="rounded-xl shadow-md w-full h-auto object-cover mb-3"
               />
 
-              <p className="text-gray-600 italic text-lg">
+              <p className="text-gray-600 italic text-lg font-prata">
                 {competition("history.2026.caption")}
               </p>
             </div>
@@ -219,11 +222,11 @@ export default function CompetitionPage() {
             <div className="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-indigo-600 rounded-full border-4 border-white shadow-md z-10 hidden lg:block" />
 
             <div className="lg:w-1/2 lg:pr-10 text-center mb-8 lg:mb-0">
-              <h3 className="text-6xl font-semibold text-indigo-700 mb-4">
+              <h3 className="text-6xl font-semibold text-indigo-700 mb-4 font-prata">
                 2025
               </h3>
 
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-gray-700 text-lg leading-relaxed font-prata">
                 {competition("history.2025.description")}
               </p>
             </div>
@@ -237,7 +240,7 @@ export default function CompetitionPage() {
                 className="rounded-xl shadow-md w-full h-auto object-cover mb-3"
               />
 
-              <p className="text-gray-600 italic text-lg">
+              <p className="text-gray-600 italic text-lg font-prata">
                 {competition("history.2025.caption")}
               </p>
             </div>
@@ -251,11 +254,11 @@ export default function CompetitionPage() {
             <div className="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-indigo-600 rounded-full border-4 border-white shadow-md z-10 hidden lg:block" />
 
             <div className="lg:w-1/2 lg:pl-10 text-center mb-8 lg:mb-0">
-              <h3 className="text-6xl font-semibold text-indigo-700 mb-4">
+              <h3 className="text-6xl font-semibold text-indigo-700 mb-4 font-prata">
                 2024
               </h3>
 
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-gray-700 text-lg leading-relaxed font-prata">
                 {competition.rich(
                   "history.2024.description",
                   {
@@ -276,7 +279,7 @@ export default function CompetitionPage() {
                 className="rounded-xl shadow-md w-full h-auto object-cover mb-3"
               />
 
-              <p className="text-gray-600 italic text-lg">
+              <p className="text-gray-600 italic text-lg font-prata">
                 {competition("history.2024.caption")}
               </p>
             </div>
@@ -290,11 +293,11 @@ export default function CompetitionPage() {
             <div className="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-indigo-600 rounded-full border-4 border-white shadow-md z-10 hidden lg:block" />
 
             <div className="lg:w-1/2 lg:pr-10 text-center mb-8 lg:mb-0">
-              <h3 className="text-6xl font-semibold text-indigo-700 mb-4">
+              <h3 className="text-6xl font-semibold text-indigo-700 mb-4  font-prata">
                 2023
               </h3>
 
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-gray-700 text-lg leading-relaxed font-prata">
                 {competition.rich(
                   "history.2023.description",
                   {
@@ -315,7 +318,7 @@ export default function CompetitionPage() {
                 className="rounded-xl shadow-md w-full h-auto object-cover mb-3"
               />
 
-              <p className="text-gray-600 italic text-lg">
+              <p className="text-gray-600 italic text-lg font-prata">
                 {competition("history.2023.caption")}
               </p>
             </div>
@@ -333,7 +336,7 @@ export default function CompetitionPage() {
                 2022
               </h3>
 
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-gray-700 text-lg leading-relaxed font-prata">
                 {competition.rich(
                   "history.2022.description",
                   {
@@ -354,7 +357,7 @@ export default function CompetitionPage() {
                 className="rounded-xl shadow-md w-full h-auto object-cover mb-3"
               />
 
-              <p className="text-gray-600 italic text-lg">
+              <p className="text-gray-600 italic text-lg  font-prata">
                 {competition("history.2022.caption")}
               </p>
             </div>
@@ -366,7 +369,7 @@ export default function CompetitionPage() {
       {/* Footer */}
 <footer className="bg-blue-100 py-10 mt-20">
   <div className="mx-auto max-w-7xl px-6">
-    <div className="grid grid-cols-1 md:grid-cols-3 items-center gap-8">
+    <div className="grid grid-cols-1 md:grid-cols-3 items-center gap-8 font-prata">
       
       {/* Left: Logo */}
       <div className="flex justify-center md:justify-start">
@@ -392,7 +395,7 @@ export default function CompetitionPage() {
             href="mailto:contact@utwind.com"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
@@ -400,7 +403,7 @@ export default function CompetitionPage() {
             href="mailto:sponsorships@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
@@ -408,7 +411,7 @@ export default function CompetitionPage() {
             href="mailto:operations@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>

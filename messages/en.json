@@ -123,9 +123,9 @@
     },
   "Footer": {
   "emails": "Emails",
-  "generalInquiries": "General Inquiries:",
-  "sponsorships": "Sponsorships:",
-  "operations": "Operations:",
+  "generalInquiries": "General Inquiries",
+  "sponsorships": "Sponsorships",
+  "operations": "Operations",
   "copyright": "© 2026 UTWind | University of Toronto"
   }
   }
@@ -165,9 +165,9 @@
 
   "Footer": {
     "emails": "Emails",
-    "generalInquiries": "General Inquiries:",
-    "sponsorships": "Sponsorships:",
-    "operations": "Operations:",
+    "generalInquiries": "General Inquiries",
+    "sponsorships": "Sponsorships",
+    "operations": "Operations",
     "copyright": "© 2026 UTWind | University of Toronto"
     }
 },
@@ -186,90 +186,60 @@
     "technicalPartners": "Technical Partners"
   },
 
-  "tiers": {
-    "title": "Sponsorship Tiers",
-    "description": "We offer customizable partnerships through technical expertise, financial contributions, and in-kind support. These contributions fund critical components, materials, research, competition expenses, and team operations. In return, sponsors gain direct access to skilled engineering students while advancing their ESG priorities. This support enables UTWind to design, build, test, and compete with innovative clean-energy technologies.",
-    "diamond": "Diamond",
-    "platinum": "Platinum",
-    "gold": "Gold",
-    "silver": "Silver",
-    "bronze": "Bronze",
-    "technicalPartner": "Technical Partner",
-    "technicalDescription": "Products, services, or technical support"
+  "descriptions": {
+  "skule": "The  Skule™ community supports UTWind through the University of Toronto Engineering Society's student levy, which provides funding for student clubs and design teams. This funding covers a significant portion of UTWind's operating costs, supporting everything from design, building, and testing to international competitions. It allows us to continue operating, expand our projects, and represent the University of Toronto at international wind turbine competitions. Thank you to all participating U of T Engineering students for making our continued operations and growth possible.",
+  "sef": "The Skule™ Endowment Fund (SEF) is a student-funded endowment that supports projects and initiatives benefiting undergraduate engineering students at the University of Toronto. SEF has helped UTWind purchase laboratory equipment for our Power Systems subteam, expand our PET plastic recycling initiative, and have a dedicated PC workstation to run simulations. We thank SEF for supporting the equipment and resources needed to advance our technical projects.",
+  "cpsif": "The Centralized Process for Student Initiative Funding (CPSIF) is a Faculty of Applied Science & Engineering program that coordinates funding for student-led initiatives across participating departments and organizations. Through CPSIF, UTWind has received funding from the Dean's Office, Department of Electrical & Computer Engineering, Division of Engineering Science, Department of Mechanical & Industrial Engineering, Department of Materials Science & Engineering, and You're Next Career Network. This funding provides greater flexibility to prototype with sustainable materials and helps free up team resources to send more delegates to international competitions. We thank all contributing departments and organizations for their support."
   },
-"allSponsorsReceive": "All Sponsors Receive:",
-
-"allSponsors": {
-  "showcases": "Invitation to team showcases",
-  "networking": "Annual networking & recruitment event",
-  "jobPostings": "Relevant job postings shared with members",
-  "impactReport": "Annual impact report",
-  "iswtcAcknowledgement": "ISWTC report acknowledgement"
-},
-
-"table": {
-  "chooseLevel": "Choose Your Level of Involvement",
-  "sponsorBenefit": "Sponsor Benefit"
+"tiers": {
+  "title": "Sponsorship Tiers",
+  "description": "We offer customizable partnerships through technical expertise, financial contributions, and in-kind support. These contributions fund critical components, materials, research, competition expenses, and team operations. In return, sponsors gain direct access to skilled engineering students while advancing their ESG priorities. This support enables UTWind to design, build, test, and compete with innovative clean-energy technologies.",
+  "diamond": "Diamond",
+  "platinum": "Platinum",
+  "gold": "Gold",
+  "silver": "Silver",
+  "bronze": "Bronze",
+  "technicalPartner": "Technical Partner",
+  "technicalDescription": "Products, services, or technical support"
 },
 
 "benefits": {
-  "website": "Website Recognition",
-  "banners": "Banners & Competition Displays",
-  "turbine": "Logo on Turbine",
-  "socialMedia": "Social Media Recognition",
-  "teamApparel": "Logo on Team Apparel",
-  "resumeBook": "Opt-in Résumé Book Access",
-  "projectSponsor": "Project Sponsor Recognition",
-  "workshop": "Annual Workshop, Tech Talk, or Sponsor Event",
-  "speakingSlot": "Kickoff / Unveiling Speaking Slot",
-  "namingRights": "Turbine Naming Rights"
+  "teamEvents": "Invitation to team events & showcases",
+  "networking": "Invitation to annual sponsor networking and recruitment event",
+  "jobPostings": "Sponsor job postings shared with members",
+  "teamApparel": "Logo on team apparel",
+  "resumeBook": "Access to team résumé book",
+  "sponsorEvent": "Team attendance at sponsor event",
+  "website": "Logo on website (linked for all)",
+  "banners": "Logo on banners & competition displays",
+  "turbine": "Logo on turbine"
 },
 
 "values": {
-  "featuredProfile": "Featured Profile",
-  "secondaryFeature": "Secondary Feature",
-  "logoOnly": "Logo Only",
-
-  "xlLogo": "XL Logo",
-  "largeLogo": "Large Logo",
-  "mediumLogo": "Medium Logo",
-  "smallLogo": "Small Logo",
-  "nameListing": "Name Listing",
-
+  "byAgreement": "By agreement",
+  "featuredProfile": "Featured profile",
+  "secondaryFeature": "Secondary feature",
+  "logoOnly": "Logo only",
   "xl": "XL",
   "large": "Large",
   "medium": "Medium",
   "small": "Small",
-  "byAgreement": "By Agreement",
-
-  "featuredVideo": "Featured Video",
-  "dedicatedPost": "Dedicated Post",
-  "groupRecognition": "Group Recognition",
-
-  "oneAvailable": "1 Available!"
-},
-
-"technical": {
-  "title": "Technical Partners",
-  "subtitle": "Your contribution. Equivalent recognition",
-  "description": "Products, services, and technical support are matched to the equivalent cash tier at a mutually agreed fair market value.",
-  "recognitionBefore": "Partners also receive",
-  "recognition": "Powered by [Company]",
-  "recognitionAfter": "recognition on the supplied component or associated project materials, where practical."
+  "nameListing": "Name listing",
+  "included": "Included",
+  "notIncluded": "Not included"
 },
 
 "notes": {
   "currency": "All sponsorship amounts and equivalent contribution values are stated in Canadian dollars (CAD).",
-  "report": "Report acknowledgement is subject to competition submission requirements.",
-  "naming": "Naming and project sponsorship are subject to availability and mutually agreed wording.",
-  "events": "Events and workshops require agreed scheduling, facility approval, and safety compliance."
+  "flexibility": "We are always open to discussing sponsorship opportunities outside the above ranges.",
+  "availability": "Subject to member availability and mutually agreed travel arrangements."
 },
   
   "Footer": {
     "emails": "Emails",
-    "generalInquiries": "General Inquiries:",
-    "sponsorships": "Sponsorships:",
-    "operations": "Operations:",
+    "generalInquiries": "General Inquiries",
+    "sponsorships": "Sponsorships",
+    "operations": "Operations",
     "copyright": "© 2026 UTWind | University of Toronto"
     } 
 },
@@ -354,9 +324,9 @@
   },
   "Footer": {
     "emails": "Emails",
-    "generalInquiries": "General Inquiries:",
-    "sponsorships": "Sponsorships:",
-    "operations": "Operations:",
+    "generalInquiries": "General Inquiries",
+    "sponsorships": "Sponsorships",
+    "operations": "Operations",
     "copyright": "© 2026 UTWind | University of Toronto"
     }
 },
@@ -373,9 +343,9 @@
   ,
   "Footer": {
     "emails": "Emails",
-    "generalInquiries": "General Inquiries:",
-    "sponsorships": "Sponsorships:",
-    "operations": "Operations:",
+    "generalInquiries": "General Inquiries",
+    "sponsorships": "Sponsorships",
+    "operations": "Operations",
     "copyright": "© 2026 UTWind | University of Toronto"
     }
 },
@@ -434,27 +404,32 @@
 
     "aero": {
       "title": "Aerodynamics",
-      "description": "The Aerodynamics subteam focuses on designing and optimizing the turbine blades for maximum efficiency. They use CFD simulations, wind-tunnel testing, and rapid prototyping to improve power output and minimize drag."
+      "description": "The Aerodynamics subteam designs and optimizes turbine blades’ shape and overall geometry to maximize rotational speed and aerodynamic efficiency. Our goal is to build accurate CFD and Q-blade simulation models to calculate lift, drag, and torque values to predict the best design possible. Join the aero-team if you like initial design iteration, airfoil designs, fluid dynamics, or aerodynamic simulations!"
+    },
+
+    "systems integration": {
+      "title": "Systems Integration",
+      "description": "The Systems Integration Team oversees every project that has significant cross-disciplinary or systems-level impact. Currently, our priority is designing a novel Blade-pitch Control System for the team’s newest turbine. Additionally, we’ll also be helping with blade manufacturing. If you love systems engineering, hands-on building, and taking on novel projects across all aspects of the turbine — we’re your crew!"
     },
 
     "mechanical": {
       "title": "Mechanical",
-      "description": "The Mechanical and Manufacturing subteam handles the structural and physical design of the turbine. They perform CAD modeling, material selection, machining, and 3D printing to bring each design to life."
+      "description": "The mechanical subteam deals with everything structural and manufacturing-related in the turbine. Things such as structural stability of the turbine, the nacelle to house the parts, 3D printing, and the manufacturing of the blades are all projects that the mechanical team is taking on. Our goal is to maximize stability and make sure all the different teams are integrated into the turbine properly."
     },
 
     "control": {
       "title": "Control Systems",
-      "description": "The Control Systems subteam develops the hardware and software that monitor and regulate turbine performance. They integrate sensors, microcontrollers, and feedback algorithms to keep the turbine stable and efficient."
+      "description": "The control systems team designs the hardware and software that allow us to monitor, control, and interface with the turbine. We use sensors to log environmental and turbine measurements, use that data to control mechanical / electrical parts in collaboration with mech, power, and pitch control, and maintain the web dashboard where you can view and interface with it all. If you are interested in microcontrollers / raspberry Pi, embedded development, sensors, networking, etc, this is the team!"
     },
 
     "power": {
       "title": "Power Systems",
-      "description": "The Power Systems subteam designs the electrical side of the turbine, including generators, converters, and circuitry. Their goal is to efficiently convert mechanical energy into reliable, usable electricity."
+      "description": "The power subteam designs the system that converts the torque generated by the turbines into electrical power! We integrate the generator and design the rectifier, converter, and sensor circuits, along with the sensors’ code and the final PCB! The power subsystem also develops the control algorithm to control the converter switches and maximize power output. If you’re interested in making PCBs, designing circuits, embedded programming, or developing control algorithms, this is the team for you!"
     },
 
     "sustainability": {
       "title": "Sustainability",
-      "description": "The Sustainability subteam leads UTWind’s PET bottle recycling initiative and promotes environmentally conscious design. They transform recycled plastic into 3D-printing filament for turbine components, closing the materials loop."
+      "description": "The Sustainability subteam’s goal is to minimize the environmental impact of our wind turbine. We collaborate with the other teams to select more sustainable materials, perform a cradle-to-grave life cycle assessment, and evaluate the turbine’s impact on local communities and wildlife. If you care about the environment, are interested in renewable energy, or want to learn how to integrate environmental awareness into engineering design, this is the team for you!"
     },
 
     "business": {

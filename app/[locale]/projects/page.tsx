@@ -64,7 +64,8 @@ export default function ProjectsPage() {
   return (
     <div className="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
       {/* Navbar */}
-<nav
+{/* navbar */}
+              <nav
                 ref={navbarRef}
                 id="navbar"
                 className="bg-white shadow-md sticky top-0 z-50 transition-all duration-250"
@@ -80,11 +81,11 @@ export default function ProjectsPage() {
                       className="h-10 w-auto"
                       priority
                     />
-                    <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+                    <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
                   </Link>
         
                   {/* desktop links */}
-                  <div className="hidden md:flex space-x-6 items-center">
+                  <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
                     <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
                     <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
                     <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -126,7 +127,7 @@ export default function ProjectsPage() {
                 </div>
         
                 {/* mobile dropdown */}
-                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
                   <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
                   <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
                   <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -151,15 +152,15 @@ export default function ProjectsPage() {
         {/* Project Toggle Section */}
         <section id="project-toggle" className="py-8">
           <div className="max-w-6xl mx-auto px-6 text-center">
-            <h2 className="text-3xl font-bold text-gray-800 mb-8">{projects("title")}</h2>
-            <p className="text-gray-900 mb-8">
+            <h2 className="text-3xl font-bold font-prata text-gray-800 mb-8">{projects("title")}</h2>
+            <p className="text-gray-900 font-prata mb-8">
               {projects("description")}
             </p>
             {/* Buttons */}
             <div className="flex flex-wrap justify-center gap-6 mb-10">
               <button
                 onClick={() => setActiveProject("pet")}
-                className={`group inline-flex items-center rounded-xl bg-indigo-600 px-6 py-3 text-white font-semibold shadow hover:bg-indigo-700 transition ${
+                className={`group inline-flex items-center rounded-xl bg-indigo-600 px-6 py-3 text-white font-semibold font-prata shadow hover:bg-indigo-700 transition ${
                   activeProject === "pet" ? "ring-4 ring-offset-2 ring-indigo-300 scale-105" : ""
                 }`}
               >
@@ -168,7 +169,7 @@ export default function ProjectsPage() {
 
               <button
                 onClick={() => setActiveProject("turbine")}
-                className={`group inline-flex items-center rounded-xl bg-blue-600 px-6 py-3 text-white font-semibold shadow hover:bg-blue-700 transition ${
+                className={`group inline-flex items-center rounded-xl bg-blue-600 px-6 py-3 text-white font-semibold font-prata shadow hover:bg-blue-700 transition ${
                   activeProject === "turbine" ? "ring-4 ring-offset-2 ring-indigo-300 scale-105" : ""
                 }`}
               >
@@ -186,22 +187,22 @@ export default function ProjectsPage() {
               <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center px-8 lg:px-16">
                 {/* Left Text */}
                 <div className="lg:w-1/2 text-left mb-12 lg:mb-0">
-                  <h2 className="text-4xl font-bold text-gray-800 mb-8">
+                  <h2 className="text-4xl font-bold font-prata text-gray-800 mb-8">
                     {projects("pet.title")}
                   </h2>
 
-                  <p className="text-lg text-gray-700 leading-relaxed mb-8">
+                  <p className="text-lg text-gray-700 leading-relaxed mb-8 font-prata">
                     {projects("pet.description")}
                   </p>
 
-                  <p className="text-lg text-gray-700 leading-relaxed">
+                  <p className="text-lg text-gray-700 leading-relaxed font-prata">
                     {projects("pet.thanksBeforeUtern")}{" "}
 
                     <a
                       href="https://utern.ca/"
                       target="_blank"
                       rel="noreferrer"
-                      className="text-indigo-700 font-semibold hover:underline"
+                      className="text-indigo-700 font-semibold font-prata hover:underline"
                     >
                       UTERN
                     </a>{" "}
@@ -212,7 +213,7 @@ export default function ProjectsPage() {
                       href="https://skulepedia.ca/wiki/Hard_Hat_Cafe"
                       target="_blank"
                       rel="noreferrer"
-                      className="text-indigo-700 font-semibold hover:underline"
+                      className="text-indigo-700 font-semibold font-prata hover:underline"
                     >
                       Hard Hat Café
                     </a>{" "}
@@ -237,7 +238,7 @@ export default function ProjectsPage() {
             {/* Recycling process */}
             <section id="recycling-process" className="bg-white py-20 relative">
               <div className="max-w-6xl mx-auto px-8 text-center relative">
-                <h2 className="text-4xl font-bold text-gray-800 mb-16">
+                <h2 className="text-4xl font-bold font-prata text-gray-800 mb-16">
                   {projects("pet.process.title")}
                 </h2>
 
@@ -274,10 +275,10 @@ export default function ProjectsPage() {
                       </div>
                     </div>
 
-                    <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                    <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                       {projects("pet.process.step1.title")}
                     </h3>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed font-prata">
                       {projects("pet.process.step1.description")}
                     </p>
 
@@ -311,10 +312,10 @@ export default function ProjectsPage() {
                       />
                     </div>
 
-                    <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                    <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                       {projects("pet.process.step2.title")}
                     </h3>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed font-prata">
                       {projects("pet.process.step2.description")}
                     </p>
 
@@ -346,7 +347,7 @@ export default function ProjectsPage() {
                           alt="Anemometer Mount"
                           className="w-full h-full object-cover rounded-xl"
                         />
-                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white text-sm bg-black/50 px-3 py-1 rounded-full">
+                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white font-prata text-sm bg-black/50 px-3 py-1 rounded-full">
                           {projects("pet.process.labels.anemometer")}
                         </p>
                       </div>
@@ -362,7 +363,7 @@ export default function ProjectsPage() {
                           alt="Gear"
                           className="w-full h-full object-cover rounded-xl"
                         />
-                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white text-sm bg-black/50 px-3 py-1 rounded-full">
+                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white font-prata text-sm bg-black/50 px-3 py-1 rounded-full">
                           {projects("pet.process.labels.gear")}
                         </p>
                       </div>
@@ -378,7 +379,7 @@ export default function ProjectsPage() {
                           alt="Nose Cone"
                           className="w-full h-full object-cover rounded-xl"
                         />
-                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white text-sm bg-black/50 px-3 py-1 rounded-full">
+                        <p className="absolute bottom-2 left-1/2 -translate-x-1/2 text-white font-prata text-sm bg-black/50 px-3 py-1 rounded-full">
                           {projects("pet.process.labels.noseCone")}
                         </p>
                       </div>
@@ -395,10 +396,10 @@ export default function ProjectsPage() {
                       </div>
                     </div>
 
-                    <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                    <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                       {projects("pet.process.step4.title")}
                     </h3>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed font-prata">
                       {projects("pet.process.step4.description")}
                     </p>
 
@@ -425,10 +426,10 @@ export default function ProjectsPage() {
                       height={240}
                       className="w-full h-60 object-cover rounded-xl mb-6 border-4 border-white shadow-md"
                     />
-                    <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                    <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                       {projects("pet.process.step3.title")}
                     </h3>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed font-prata">
                       {projects("pet.process.step3.description")}
                     </p>
 
@@ -452,11 +453,11 @@ export default function ProjectsPage() {
             {/* Contribution / Why Recycle */}
             <section id="recycling-contribute" className="bg-blue-50 py-20">
               <div className="max-w-5xl mx-auto px-6 text-center">
-                <h2 className="text-4xl font-bold text-gray-800 mb-10">
+                <h2 className="text-4xl font-bold font-prata text-gray-800 mb-10">
                   {projects("pet.contribute.title")}
                 </h2>
 
-                <p className="text-lg text-gray-700 leading-relaxed mb-6">
+                <p className="text-lg text-gray-700 leading-relaxed mb-6 font-prata">
                   {projects("pet.contribute.description")}{" "}
                   <a
                     href="mailto:contact@utwind.com"
@@ -468,10 +469,10 @@ export default function ProjectsPage() {
                 </p>
 
                 <div className="bg-white rounded-2xl shadow-md p-8 border-2 border-blue-200 text-left max-w-3xl mx-auto">
-                  <h3 className="text-2xl font-semibold text-indigo-700 mb-4 text-center">
+                  <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-4 text-center">
                     {projects("pet.contribute.guidelinesTitle")}
                   </h3>
-                  <ul className="list-disc text-gray-700 leading-relaxed space-y-3 pl-6">
+                  <ul className="list-disc text-gray-700 leading-relaxed space-y-3 pl-6 font-prata">
                     <li>{projects("pet.contribute.guideline1")}</li>
                     <li>{projects("pet.contribute.guideline2")}</li>
                     <li>{projects("pet.contribute.guideline3")}</li>
@@ -481,13 +482,13 @@ export default function ProjectsPage() {
                 </div>
 
                 <div className="mt-16">
-                  <h3 className="text-3xl font-bold text-gray-800 mb-6">
+                  <h3 className="text-3xl font-bold text-gray-800 mb-6 font-prata">
                     {projects("pet.recycleWhy.title")}
                   </h3>
-                  <p className="text-gray-700 text-lg mb-4">
+                  <p className="text-gray-700 text-lg mb-4 font-prata">
                     {projects("pet.recycleWhy.description")}
                   </p>
-                  <ul className="space-y-3 text-indigo-600 font-medium text-lg">
+                  <ul className="space-y-3 text-indigo-600 font-medium font-prata text-lg">
                     <li>
                       <a
                         href="https://www.canada.ca/en/environment-climate-change/services/managing-reducing-waste/reduce-plastic-waste.html"
@@ -539,11 +540,11 @@ export default function ProjectsPage() {
         {activeProject === "turbine" && (
           <section className="bg-blue-50 py-20 text-center">
             <div className="max-w-4xl mx-auto px-6">
-              <h2 className="text-4xl font-bold text-gray-800 mb-6">{projects("turbine.title")}</h2>
-              <p className="text-lg text-gray-700 mb-8">
+              <h2 className="text-4xl font-bold font-prata text-gray-800 mb-6">{projects("turbine.title")}</h2>
+              <p className="text-lg text-gray-700 mb-8 font-prata">
                  {projects("turbine.description")}
               </p>
-              <p className="text-lg text-gray-700 mb-8">
+              <p className="text-lg text-gray-700 mb-8 font-prata">
                   {projects("turbine.comingSoon")}
               </p>
             </div>
@@ -572,7 +573,7 @@ export default function ProjectsPage() {
 
       {/* Middle: Contact links */}
       <div className="flex flex-col items-center text-center">
-        <h3 className="text-lg font-bold text-black mb-3">
+        <h3 className="text-lg font-bold text-black mb-3 font-prata">
           {footer("contactUs")}
         </h3>
 
@@ -581,7 +582,7 @@ export default function ProjectsPage() {
             href="mailto:contact@utwind.com"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
@@ -589,7 +590,7 @@ export default function ProjectsPage() {
             href="mailto:sponsorships@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
@@ -597,7 +598,7 @@ export default function ProjectsPage() {
             href="mailto:operations@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>
@@ -642,7 +643,7 @@ export default function ProjectsPage() {
 
       {/* Right: Copyright */}
       <div className="flex justify-center md:justify-end">
-        <p className="text-sm text-black">
+        <p className="text-sm text-black font-prata">
           &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
         </p>
       </div>

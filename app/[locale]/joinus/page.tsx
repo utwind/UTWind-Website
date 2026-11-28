@@ -64,11 +64,11 @@ export default function JoinUsPage() {
                       className="h-10 w-auto"
                       priority
                     />
-                    <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+                    <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
                   </Link>
         
                   {/* desktop links */}
-                  <div className="hidden md:flex space-x-6 items-center">
+                  <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
                     <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
                     <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
                     <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -110,7 +110,7 @@ export default function JoinUsPage() {
                 </div>
         
                 {/* mobile dropdown */}
-                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
                   <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
                   <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
                   <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -146,11 +146,11 @@ export default function JoinUsPage() {
 
     {/* Title + description */}
     <div className="text-center mb-10">
-      <h2 className="text-4xl font-bold text-white mb-6">
+      <h2 className="text-4xl font-bold text-white font-prata mb-6">
         {joinUs("meetings.title")}
       </h2>
 
-      <p className="text-xl font-bold text-white">
+      <p className="text-xl font-bold text-white font-prata">
         {joinUs("meetings.description")}
       </p>
     </div>
@@ -160,75 +160,75 @@ export default function JoinUsPage() {
 
       {/* Aerodynamics */}
       <div className="bg-white/100 backdrop-blur-sm rounded-xl shadow-md p-5 text-center">
-        <h3 className="text-xl font-bold text-blue-900 mb-2">
+        <h3 className="text-xl font-bold text-blue-900 font-prata mb-2">
           {joinUs("meetings.aero.name")}
         </h3>
 
-        <p className="text-gray-800">
+        <p className="text-gray-800 font-prata">
           {joinUs("meetings.aero.time")}
         </p>
 
-        <p className="text-gray-600">
+        <p className="text-gray-600 font-prata">
           {joinUs("meetings.aero.location")}
         </p>
       </div>
 
       {/* Mechanical */}
       <div className="bg-white/100 backdrop-blur-sm rounded-xl shadow-md p-5 text-center">
-        <h3 className="text-xl font-bold text-blue-900 mb-2">
+        <h3 className="text-xl font-bold text-blue-900 font-prata mb-2">
           {joinUs("meetings.mechanical.name")}
         </h3>
 
-        <p className="text-gray-800">
+        <p className="text-gray-800 font-prata">
           {joinUs("meetings.mechanical.time")}
         </p>
 
-        <p className="text-gray-600">
+        <p className="text-gray-600 font-prata">
           {joinUs("meetings.mechanical.location")}
         </p>
       </div>
 
       {/* Control Systems */}
       <div className="bg-white/100 backdrop-blur-sm rounded-xl shadow-md p-5 text-center">
-        <h3 className="text-xl font-bold text-blue-900 mb-2">
+        <h3 className="text-xl font-bold text-blue-900 font-prata mb-2">
           {joinUs("meetings.control.name")}
         </h3>
 
-        <p className="text-gray-800">
+        <p className="text-gray-800 font-prata">
           {joinUs("meetings.control.time")}
         </p>
 
-        <p className="text-gray-600">
+        <p className="text-gray-600 font-prata">
           {joinUs("meetings.control.location")}
         </p>
       </div>
 
       {/* Power Systems */}
       <div className="bg-white/100 backdrop-blur-sm rounded-xl shadow-md p-5 text-center">
-        <h3 className="text-xl font-bold text-blue-900 mb-2">
+        <h3 className="text-xl font-bold text-blue-900 font-prata mb-2">
           {joinUs("meetings.power.name")}
         </h3>
 
-        <p className="text-gray-800">
+        <p className="text-gray-800 font-prata">
           {joinUs("meetings.power.time")}
         </p>
 
-        <p className="text-gray-600">
+        <p className="text-gray-600 font-prata">
           {joinUs("meetings.power.location")}
         </p>
       </div>
 
       {/* Sustainability */}
       <div className="bg-white/100 backdrop-blur-sm rounded-xl shadow-md p-5 text-center">
-        <h3 className="text-xl font-bold text-blue-900 mb-2">
+        <h3 className="text-xl font-bold text-blue-900 font-prata mb-2">
           {joinUs("meetings.sustainability.name")}
         </h3>
 
-        <p className="text-gray-800">
+        <p className="text-gray-800 font-prata">
           {joinUs("meetings.sustainability.time")}
         </p>
 
-        <p className="text-gray-600">
+        <p className="text-gray-600 font-prata">
           {joinUs("meetings.sustainability.location")}
         </p>
       </div>
@@ -239,7 +239,7 @@ export default function JoinUsPage() {
     {/* Forms  Section */}
     <section className="py-15 bg-gradient-to-b from-blue-100 to-blue-200  flex items-center">
 <div className="max-w-6xl mx-auto px-6 w-full">
-<h2 className="text-4xl md:text-5xl font-bold text-center mb-8 text-blue-900 drop-shadow-sm">
+<h2 className="text-4xl md:text-5xl font-bold font-prata text-center mb-8 text-blue-900 drop-shadow-sm">
 {joinUs("forms.title")}
 </h2>
 
@@ -250,10 +250,10 @@ target="_blank" rel="noopener noreferrer"
 href="https://docs.google.com/forms/d/e/1FAIpQLScY2iR7qBZJUIgsyzM0dSK8P6kQg10vSSDIyVwv_enu-DqESw/viewform"
 className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 border border-blue-300 hover:shadow-2xl hover:-translate-y-2 transition-all"
 >
-<h3 className="text-2xl font-bold mb-4 text-blue-800 group-hover:text-blue-600">
+<h3 className="text-2xl font-bold font-prata mb-4 text-blue-800 group-hover:text-blue-600">
 {joinUs("forms.recruitment.title")}
 </h3>
-<p className="text-blue-700">
+<p className="text-blue-700 font-prata">
 {joinUs("forms.recruitment.description")}
 </p>
 </Link>
@@ -263,10 +263,10 @@ target="_blank" rel="noopener noreferrer"
 href="https://docs.google.com/forms/d/e/1FAIpQLSc1PIgdVWMF30m6HM2xMk0st6mY-030NuIWdpYo-PdiCQ88Sg/viewform"
 className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 border border-blue-300 hover:shadow-2xl hover:-translate-y-2 transition-all"
 >
-<h3 className="text-2xl font-bold mb-4 text-blue-800 group-hover:text-blue-600">
+<h3 className="text-2xl font-bold font-prata mb-4 text-blue-800 group-hover:text-blue-600">
 {joinUs("forms.feedback.title")}
 </h3>
-<p className="text-blue-700">
+<p className="text-blue-700 font-prata">
 {joinUs("forms.feedback.description")}
 </p>
 </Link>
@@ -281,66 +281,76 @@ className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 bord
           data-aos="fade-up"
         >
           <div className="max-w-6xl mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold text-gray-800 mb-10">
+            <h2 className="text-4xl font-bold font-prata text-gray-800 mb-10">
               {joinUs("subteams.title")}
             </h2>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left text-gray-700">
               {/* Aerodynamics */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.aero.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.aero.description")}
                 </p>
               </div>
 
               {/* Mechanical & Manufacturing */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.mechanical.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.mechanical.description")}
+                </p>
+              </div>
+
+              {/* Systems Integration */}
+              <div>
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
+                  {joinUs("subteams.systems integration.title")}
+                </h3>
+                <p className="font-prata">
+                  {joinUs("subteams.systems integration.description")}
                 </p>
               </div>
 
               {/* Control Systems */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.control.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.control.description")}
                 </p>
               </div>
 
               {/* Power Systems */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.power.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.power.description")}
                 </p>
               </div>
 
               {/* Sustainability */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.sustainability.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.sustainability.description")}
                 </p>
               </div>
               {/* Business */}
               <div>
-                <h3 className="text-2xl font-semibold text-indigo-700 mb-2">
+                <h3 className="text-2xl font-semibold font-prata text-indigo-700 mb-2">
                   {joinUs("subteams.business.title")}
                 </h3>
-                <p>
+                <p className="font-prata">
                   {joinUs("subteams.business.description")}
                 </p>
               </div>
@@ -370,16 +380,16 @@ className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 bord
 
       {/* Middle: Contact links */}
       <div className="flex flex-col items-center text-center">
-        <h3 className="text-lg font-bold text-black mb-3">
+        <h3 className="text-lg font-bold font-prata text-black mb-3">
           {footer("contactUs")}
         </h3>
 
-        <div className="flex flex-col gap-2 text-black">
+        <div className="flex flex-col gap-2 font-prata text-black">
           <a
             href="mailto:contact@utwind.com"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
@@ -387,7 +397,7 @@ className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 bord
             href="mailto:sponsorships@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
@@ -395,7 +405,7 @@ className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 bord
             href="mailto:operations@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>
@@ -440,7 +450,7 @@ className="group block bg-white/80 backdrop-blur shadow-lg rounded-2xl p-10 bord
 
       {/* Right: Copyright */}
       <div className="flex justify-center md:justify-end">
-        <p className="text-sm text-black">
+        <p className="text-sm text-black font-prata">
           &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
         </p>
       </div>

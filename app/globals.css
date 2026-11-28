@@ -5,15 +5,27 @@
   --foreground: #171717;
 }
 
+/* Tailwind CSS v4 theme directive. */
+/* stylelint-disable at-rule-no-unknown */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}  
+}
+/* stylelint-enable at-rule-no-unknown */
+.font-unna {
+  font-family: var(--font-unna), serif;
+}
+
+.font-prata {
+  font-family: var(--font-prata), serif;
+}
+
 .font-orbitron {
   font-family: var(--font-orbitron), sans-serif;
 }
+
 .font-racing {
   font-family: var(--font-racing-sans-one), sans-serif;
 }

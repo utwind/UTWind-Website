@@ -192,11 +192,11 @@ If you have any questions, feel free to contact anyone on the leadership team at
               className="h-10 w-auto"
               priority
             />
-            <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+            <span className="text-2xl font-bold text-blue-900 font-prata font-extrabold">UTWind</span>
           </Link>
 
           {/* desktop links */}
-          <div className="hidden md:flex space-x-6 items-center">
+          <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
             <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
             <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
             <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -238,7 +238,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
         </div>
 
         {/* mobile dropdown */}
-        <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+        <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
           <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
           <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
           <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -315,16 +315,21 @@ If you have any questions, feel free to contact anyone on the leadership team at
     </div>
   </div>
     {/* Hero text */}
-    <div className="relative z-20 max-w-3xl px-8 md:px-16">
-      <h1 className="text-8xl md:text-9xl font-racing">
+    <div className="relative z-20 max-w-3xl px-8 md:px-16"
+      data-aos="fade-up"
+      data-aos-duration="1500"
+      data-aos-delay="0"
+    >
+      
+      <h1 className="text-8xl md:text-9xl font-prata font-extrabold">
         {home("title")}
       </h1>
 
-      <h1 className="text-7xl md:text-7xl font-racing">
+      <h1 className="text-7xl md:text-7xl font-prata mt-4">
         {home("subtitle")}
       </h1>
 
-      <p className="text-5xl md:text-3xl font-racing">
+      <p className="text-5xl md:text-3xl font-prata mt-6">
         {home("description")}
       </p>
     </div>
@@ -342,7 +347,8 @@ If you have any questions, feel free to contact anyone on the leadership team at
     className="absolute inset-0 bg-cover bg-center"
     style={{
       backgroundImage: "url('/images/2025-2026 Gallery/IMG_0471.JPG')",
-      backgroundPosition: "center 60%",
+      backgroundPosition: "center 70%",
+      backgroundSize: "cover",
     }}
   />
 
@@ -350,18 +356,18 @@ If you have any questions, feel free to contact anyone on the leadership team at
   <div className="absolute inset-0 z-[5] bg-black/50 pointer-events-none" />
 
   {/* About content */}
-  <div className="relative z-20 max-w-2xl mx-auto px-6 text-center">
-    <h2 className="text-6xl font-bold mb-6">
+  <div className="relative z-20 max-w-4xl mx-auto px-6 text-center">
+    <h2 className="text-6xl font-unna mb-6">
       {about("title")}
     </h2>
 
-    <h2 className="text-2xl mb-6">
+    <h2 className="w-full text-xl mb-6 font-prata">
       {about("description")}
     </h2>
 
     <a
       href="/team"
-      className="inline-block mt-8 bg-indigo-200 hover:bg-indigo-400 text-black font-semibold py-4 px-10 rounded-lg shadow-md text-lg transition duration-300"
+      className="inline-block mt-8 bg-indigo-200 hover:bg-indigo-400 text-black font-semibold py-4 px-8 rounded-lg shadow-md text-lg transition duration-300"
     >
       {about("button")}
     </a>
@@ -379,11 +385,11 @@ If you have any questions, feel free to contact anyone on the leadership team at
 
 
     <div className="relative z-20 max-w-2xl mx-auto px-6 text-center">
-      <h2 className="text-6xl font-bold mb-6">
+      <h2 className="text-6xl font-unna mb-6">
         {vision("title")}
       </h2>
 
-      <p className="text-2xl italic leading-relaxed">
+      <p className="text-2xl italic leading-relaxed font-unna">
         &quot;{vision("description")}&quot;
       </p>
     </div>
@@ -397,7 +403,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
       {/* Contact content */}
     </section>
       <section id="contact" className="py-20">
-        <div className="max-w-6xl mx-auto px-6">
+        <div className="max-w-6xl mx-auto px-6 font-prata">
           <h2 className="text-4xl font-bold text-gray-800 text-center mb-8">{contact("title")}</h2>
           <p className="text-center text-xl text-gray-700 max-w-2xl mx-auto mb-12">
             {contact("description")}
@@ -446,7 +452,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
                 <span>UTWind LinkedIn</span>
               </a>
               </p>
-              <p className="text-gray-700 mb-4">
+              <p className="text-gray-700 mb-4 font-prata">
                 <strong>Address:</strong><br />
                 Myhal Centre for Engineering Innovation & Entrepreneurship<br />
                 55 St George St, Toronto, ON M5S 0C9
@@ -489,16 +495,16 @@ If you have any questions, feel free to contact anyone on the leadership team at
 
       {/* Middle: Contact links */}
       <div className="flex flex-col items-center text-center">
-        <h3 className="text-lg font-bold text-black mb-3">
+        <h3 className="text-lg font-bold text-black mb-3 font-prata">
           {footer("contactUs")}
         </h3>
 
-        <div className="flex flex-col gap-2 text-black">
+        <div className="flex flex-col gap-2 text-black font-prata">
           <a
             href="mailto:contact@utwind.com"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
@@ -506,7 +512,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
             href="mailto:sponsorships@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
@@ -514,7 +520,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
             href="mailto:operations@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>
@@ -559,7 +565,7 @@ If you have any questions, feel free to contact anyone on the leadership team at
 
       {/* Right: Copyright */}
       <div className="flex justify-center md:justify-end">
-        <p className="text-sm text-black">
+        <p className="text-sm text-black font-prata">
           &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
         </p>
       </div>

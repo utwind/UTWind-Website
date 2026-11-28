@@ -1,11 +1,20 @@
 // app/layout.tsx
+
 import type { Metadata } from "next";
 import "./globals.css";
+
 import { Analytics } from "@vercel/analytics/react";
-import { Inter, Montserrat, Geist, Geist_Mono, Orbitron, Racing_Sans_One } from "next/font/google";
+import {
+  Inter,
+  Montserrat,
+  Orbitron,
+  Racing_Sans_One,
+  Unna,
+  Prata,
+} from "next/font/google";
+
 import PageLoader from "./[locale]/components/Pageloader";
 
-// Main fonts you want (Inter + Montserrat)
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -17,24 +26,27 @@ const montserrat = Montserrat({
   variable: "--font-montserrat",
 });
 
-// Optional: keep Geist (Next.js default template fonts)
-const geistSans = Geist({
+const unna = Unna({
   subsets: ["latin"],
-  variable: "--font-geist-sans",
+  weight: ["400", "700"],
+  variable: "--font-unna",
 });
 
-const geistMono = Geist_Mono({
+const prata = Prata({
   subsets: ["latin"],
-  variable: "--font-geist-mono",
+  weight: ["400"],
+  variable: "--font-prata",
 });
+
 const orbitron = Orbitron({
   subsets: ["latin"],
   weight: ["400", "600", "700", "900"],
   variable: "--font-orbitron",
 });
+
 const racingSansOne = Racing_Sans_One({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400"],
   variable: "--font-racing-sans-one",
 });
 
@@ -52,15 +64,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${montserrat.variable} ${geistSans.variable} ${geistMono.variable} ${orbitron.variable} ${racingSansOne.variable}`}
-
+      className={`${inter.variable} ${montserrat.variable} ${orbitron.variable} ${racingSansOne.variable} ${unna.variable} ${prata.variable}`}
     >
       <body className="antialiased">
-      <PageLoader>
-        {children}
-      </PageLoader>
-      <Analytics />
-    </body>
+        <PageLoader>{children}</PageLoader>
+        <Analytics />
+      </body>
     </html>
   );
 }

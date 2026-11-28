@@ -60,11 +60,11 @@ export default function SponsorsPage() {
             className="h-10 w-auto"
             priority
           />
-          <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+          <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
         </Link>
 
         {/* desktop links */}
-        <div className="hidden md:flex space-x-6 items-center">
+        <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
           <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
           <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
           <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -106,7 +106,7 @@ export default function SponsorsPage() {
       </div>
 
       {/* mobile dropdown */}
-      <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+      <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
         <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
         <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
         <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -127,12 +127,12 @@ export default function SponsorsPage() {
       >
           <div className="w-full bg-blue-50 border-y border-blue-200 py-16 mb-16">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-6xl font-bold mb-10 text-blue-800">
+          <h2 className="text-6xl font-bold font-prata mb-10 text-blue-800">
             {sponsors("title")}
           </h2>
 
     <div className="max-w-7xl mx-auto px-6 text-center">
-      <p className="text-2xl leading-relaxed text-gray-800">
+      <p className="text-2xl leading-relaxed font-prata text-gray-800">
         {sponsors("description")}
       </p>
     </div>
@@ -142,7 +142,7 @@ export default function SponsorsPage() {
               href="/files/UTWind Sponsorship Package 2026-2027.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-blue-700 px-16 py-10 text-2xl font-semibold text-white shadow-md transition hover:bg-blue-800 hover:shadow-lg"
+              className="inline-flex items-center justify-center rounded-full font-prata bg-blue-700 px-16 py-10 text-2xl font-semibold text-white shadow-md transition hover:bg-blue-800 hover:shadow-lg"
             >
               {sponsors("packageButton")}
             </a>
@@ -153,87 +153,124 @@ export default function SponsorsPage() {
       
       {/* Sponsor Rankings */}
 
-      <div className="space-y-16">
-        {/* Diamond */}
-        <div>
-          <h3 className="text-center py-4 text-6xl font-bold text-blue-900 mb-8">
-            {sponsors("categories.diamond")}
-          </h3>
+      <div className="space-y-20">
 
-          <div className="flex justify-center">
-            <a
-              href="https://skule.ca/"
-              target="_blank"
-              rel="noreferrer"
-              className="block transform hover:scale-105 transition"
-              data-aos="zoom-in"
-            >
-              <Image
-                src="/images/sponsors/SKULE.png"
-                alt="Skule"
-                width={360}
-                height={260}
-                className="h-40 w-auto object-contain mx-auto"
-              />
-            </a>
-          </div>
+  {/* Diamond */}
+  <div>
+    <h3 className="text-center py-4 text-6xl font-bold font-prata text-blue-900 mb-8">
+      {sponsors("categories.diamond")}
+    </h3>
+
+    <div className="max-w-5xl mx-auto">
+      <a
+        href="https://skule.ca/"
+        target="_blank"
+        rel="noreferrer"
+        data-aos="zoom-in"
+        className="group flex flex-col md:flex-row items-center gap-8 rounded-2xl bg-white p-8 shadow-md hover:shadow-xl transition"
+      >
+        {/* Logo */}
+        <div className="w-full md:w-2/5 flex justify-center">
+          <Image
+            src="/images/sponsors/SKULE.png"
+            alt="Skule"
+            width={360}
+            height={260}
+            className="h-40 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </div>
-        {/* Platinum */}
-        {/*
-        <div>
-          {sponsors("categories.platinum")}
 
-          <p className="text-gray-500 italic">
-            No platinum sponsors currently
+        {/* Description */}
+        <div className="w-full md:w-3/5 text-center md:text-left">
+          <h4 className="text-3xl font-bold font-prata text-[#0E3A64] mb-3">
+            Skule™
+          </h4>
+
+          <p className="text-lg text-gray-700 font-prata leading-relaxed">
+            {sponsors("descriptions.skule")}
           </p>
         </div>
-        */}
-        {/* Gold */}
-        <div>
-            <h3 className="text-center py-4 text-6xl font-bold text-yellow-600 mb-8">
-              {sponsors("categories.gold")}
-            </h3>
+      </a>
+    </div>
+  </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 max-w-3xl mx-auto">
-            {/* SEF */}
-            <a
-              href="https://skule.ca/finances/SEF.html"
-              target="_blank"
-              rel="noreferrer"
-              className="block transform hover:scale-105 transition"
-              data-aos="zoom-in"
-            >
-              <Image
-                src="/images/sponsors/sef-logo.jpg"
-                alt="SEF"
-                width={700}
-                height={260}
-                className="h-32 w-full object-contain mx-auto"
-              />
-            </a>
 
-            {/* CPSIF */}
-            <a
-              href="https://www.engineering.utoronto.ca/current-students/centralized-process-for-student-initiative-funding-cpsif/"
-              target="_blank"
-              rel="noreferrer"
-              className="block transform hover:scale-105 transition"
-              data-aos="zoom-in"
-            >
-              <Image
-                src="/images/sponsors/CPSIF.png"
-                alt="CPSIF"
-                width={320}
-                height={240}
-                className="h-32 w-full object-contain mx-auto"
-              />
-            </a>
-          </div>
+  {/* Gold */}
+  <div>
+    <h3 className="text-center py-4 text-6xl font-bold font-prata text-yellow-600 mb-8">
+      {sponsors("categories.gold")}
+    </h3>
+
+    <div className="space-y-8 max-w-5xl mx-auto">
+
+      {/* SEF */}
+      <a
+        href="https://skule.ca/finances/SEF.html"
+        target="_blank"
+        rel="noreferrer"
+        data-aos="zoom-in"
+        className="group flex flex-col md:flex-row items-center gap-8 rounded-2xl bg-white p-8 shadow-md hover:shadow-xl transition"
+      >
+        {/* Logo */}
+        <div className="w-full md:w-2/5 flex justify-center">
+          <Image
+            src="/images/sponsors/sef-logo.jpg"
+            alt="Skule Endowment Fund"
+            width={700}
+            height={260}
+            className="h-32 w-full max-w-sm object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </div>
 
+        {/* Description */}
+        <div className="w-full md:w-3/5 text-center md:text-left">
+          <h4 className="text-3xl font-bold font-prata text-[#0E3A64] mb-3">
+            Skule™ Endowment Fund
+          </h4>
+
+          <p className="text-lg text-gray-700 font-prata leading-relaxed">
+            {sponsors("descriptions.sef")}
+          </p>
+        </div>
+      </a>
+
+
+      {/* CPSIF */}
+      <a
+        href="https://www.engineering.utoronto.ca/current-students/centralized-process-for-student-initiative-funding-cpsif/"
+        target="_blank"
+        rel="noreferrer"
+        data-aos="zoom-in"
+        className="group flex flex-col md:flex-row items-center gap-8 rounded-2xl bg-white p-8 shadow-md hover:shadow-xl transition"
+      >
+        {/* Logo */}
+        <div className="w-full md:w-2/5 flex justify-center">
+          <Image
+            src="/images/sponsors/CPSIF.png"
+            alt="CPSIF"
+            width={320}
+            height={240}
+            className="h-32 w-full max-w-sm object-contain transition-transform duration-300 group-hover:scale-105"
+          />
+        </div>
+
+        {/* Description */}
+        <div className="w-full md:w-3/5 text-center md:text-left">
+          <h4 className="text-3xl font-bold font-prata text-[#0E3A64] mb-3">
+            CPSIF
+          </h4>
+
+          <p className="text-lg text-gray-700 font-prata leading-relaxed">
+            {sponsors("descriptions.cpsif")}
+          </p>
+        </div>
+      </a>
+
+    </div>
+  </div>
         {/* Silver */}
         <div>
-          <h3 className="text-center py-4 text-6xl font-bold text-gray-800 mb-8">
+          <h3 className="text-center py-4 text-6xl font-bold font-prata text-gray-800 mb-8">
             {sponsors("categories.silver")}
           </h3>
 
@@ -273,7 +310,7 @@ export default function SponsorsPage() {
 
         {/* Bronze */}
         <div>
-          <h3 className="text-center py-4 text-6xl font-bold text-amber-800 mb-8">
+          <h3 className="text-center py-4 text-6xl font-bold font-prata text-amber-800 mb-8">
             {sponsors("categories.bronze")}
           </h3>
           <div className="flex justify-center">
@@ -297,7 +334,7 @@ export default function SponsorsPage() {
 
         {/* Technical Partners */}
         <div>
-          <h3 className="text-center py-4 text-6xl font-bold text-green-800 mb-8">
+          <h3 className="text-center py-4 text-6xl font-bold font-prata text-green-800 mb-8">
             {sponsors("categories.technicalPartners")}
           </h3>
 
@@ -390,392 +427,323 @@ export default function SponsorsPage() {
         </div>
         </div>
     </section>
-        {/* Sponsorship Tiers */}
-{/* Sponsorship Tiers */}
-<section className="bg-white py-20 px-4">
-  <div className="max-w-7xl mx-auto">
+       {/* Sponsorship Tiers */}
+<section className="font-prata bg-gradient-to-b from-[#064565] via-[#39758F] to-[#B5CDDB] py-20 px-4">
+  <div className="max-w-7xl mx-auto font-prata">
 
-    {/* Main title */}
-    <div className="text-center mb-8">
-      <h2 className="text-5xl md:text-7xl font-bold uppercase text-[#0B4F73] tracking-wide">
+    {/* Title */}
+    <div className="text-center text-white mb-10">
+      <h2 className="font-prata text-4xl md:text-7xl font-bold uppercase tracking-wide">
         {sponsors("tiers.title")}
       </h2>
 
-      <div className="w-3/4 max-w-3xl h-1 bg-[#0B4F73] mx-auto mt-5" />
-    </div>
+      <div className="w-4/5 h-[3px] bg-white mx-auto my-5" />
 
-
-    {/* All Sponsors Receive */}
-    <div className="bg-blue-100 border-l-4 border-[#0B4F73] px-5 py-4 mb-8">
-      <h3 className="text-xl md:text-2xl font-bold uppercase text-[#0B4F73]">
-        {sponsors("allSponsorsReceive")}
-      </h3>
-
-      <p className="text-sm md:text-base text-[#0B4F73] mt-1 leading-relaxed">
-        {sponsors("allSponsors.showcases")} •{" "}
-        {sponsors("allSponsors.networking")}
-        <br />
-
-        {sponsors("allSponsors.jobPostings")} •{" "}
-        {sponsors("allSponsors.impactReport")} •{" "}
-        {sponsors("allSponsors.iswtcAcknowledgement")}
-        <sup>1</sup>
+      <p className="font-prata text-lg md:text-2xl leading-relaxed max-w-6xl mx-auto">
+        {sponsors("tiers.description")}
       </p>
     </div>
 
 
-    {/* Choose your level */}
-    <h3 className="text-xl md:text-2xl font-bold uppercase text-[#0B4F73] mb-3">
-      {sponsors("table.chooseLevel")}
-    </h3>
-
-
     {/* Sponsorship Table */}
     <div className="overflow-x-auto">
-      <table className="w-full min-w-[1050px] border-collapse text-center">
+      <table className="font-prata w-full min-w-[1100px] border-collapse table-fixed text-center">
 
-        {/* Header */}
+        {/* Column Widths */}
+        <colgroup>
+          <col className="w-[26%]" />
+          <col className="w-[11.5%]" />
+          <col className="w-[11.5%]" />
+          <col className="w-[11.5%]" />
+          <col className="w-[11.5%]" />
+          <col className="w-[11.5%]" />
+          <col className="w-[16.5%]" />
+        </colgroup>
+
+
+        {/* Table Header */}
         <thead>
-          <tr className="bg-[#0B4F73] text-white">
+          <tr className="bg-[#064565] text-white">
 
-            {/* Benefit column */}
-            <th className="border border-white px-5 py-5 text-left w-[36%]">
-              <span className="text-lg font-bold uppercase">
-                {sponsors("table.sponsorBenefit")}
-              </span>
-            </th>
+            {/* Empty Header */}
+            <th className="border-2 border-[#467B95] p-4" />
 
+            {/* Sponsorship Tiers */}
+            {[
+              {
+                key: "diamond",
+                price: "$10,000+",
+                color: "#22D3EE",
+              },
+              {
+                key: "platinum",
+                price: "$5,000+",
+                color: "#BACDD9",
+              },
+              {
+                key: "gold",
+                price: "$2,500+",
+                color: "#FACC15",
+              },
+              {
+                key: "silver",
+                price: "$1,000+",
+                color: "#C0C0C0",
+              },
+              {
+                key: "bronze",
+                price: "$500+",
+                color: "#CD7F32",
+              },
+              {
+                key: "technicalPartner",
+                price: null,
+                color: "#FFFFFF",
+              },
+            ].map((tier) => (
+              <th
+                key={tier.key}
+                scope="col"
+                className="font-prata border-2 border-[#467B95] px-3 py-6 align-top"
+              >
+                {/* Tier Name */}
+                <h3 className="font-prata text-lg md:text-xl font-bold">
+                  {sponsors(`tiers.${tier.key}`)}
+                </h3>
 
-            {/* Diamond */}
-            <th className="border border-white px-3 py-5">
-              <div className="text-xl font-bold">
-                {sponsors("tiers.diamond")}
-              </div>
+                {/* Coloured Underline */}
+                <div
+                  className="w-12 h-[3px] mx-auto my-3"
+                  style={{ backgroundColor: tier.color }}
+                />
 
-              <div className="w-12 h-[2px] bg-sky-300 mx-auto my-2" />
-
-              <div className="text-sky-300 text-lg">
-                $10,000+
-              </div>
-
-              <div className="text-xs font-bold uppercase mt-2">
-                {sponsors("values.oneAvailable")}
-              </div>
-            </th>
-
-
-            {/* Platinum */}
-            <th className="border border-white px-3 py-5">
-              <div className="text-xl font-bold">
-                {sponsors("tiers.platinum")}
-              </div>
-
-              <div className="w-12 h-[2px] bg-gray-300 mx-auto my-2" />
-
-              <div className="text-sky-300 text-lg">
-                $5,000+
-              </div>
-            </th>
-
-
-            {/* Gold */}
-            <th className="border border-white px-3 py-5">
-              <div className="text-xl font-bold">
-                {sponsors("tiers.gold")}
-              </div>
-
-              <div className="w-12 h-[2px] bg-yellow-400 mx-auto my-2" />
-
-              <div className="text-sky-300 text-lg">
-                $2,500+
-              </div>
-            </th>
-
-
-            {/* Silver */}
-            <th className="border border-white px-3 py-5">
-              <div className="text-xl font-bold">
-                {sponsors("tiers.silver")}
-              </div>
-
-              <div className="w-12 h-[2px] bg-gray-300 mx-auto my-2" />
-
-              <div className="text-sky-300 text-lg">
-                $1,000+
-              </div>
-            </th>
-
-
-            {/* Bronze */}
-            <th className="border border-white px-3 py-5">
-              <div className="text-xl font-bold">
-                {sponsors("tiers.bronze")}
-              </div>
-
-              <div className="w-12 h-[2px] bg-amber-600 mx-auto my-2" />
-
-              <div className="text-sky-300 text-lg">
-                $500+
-              </div>
-            </th>
+                {/* Tier Price */}
+                {tier.price ? (
+                  <p className="font-prata text-xl font-medium text-[#72B8D0]">
+                    {tier.price}
+                  </p>
+                ) : (
+                  <p className="font-prata text-sm font-normal text-[#72B8D0] leading-snug">
+                    {sponsors("tiers.technicalDescription")}
+                  </p>
+                )}
+              </th>
+            ))}
 
           </tr>
         </thead>
 
 
-        <tbody className="text-[#0B4F73]">
+        {/* Table Body */}
+        <tbody>
+          {[
+            // Team events and showcases
+            {
+              benefit: "teamEvents",
+              values: [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+              ],
+            },
 
-          {/* Website Recognition */}
-          <tr className="bg-blue-50">
-            <td className="tier-label">
-              {sponsors("benefits.website")}
-            </td>
+            // Networking and recruitment
+            {
+              benefit: "networking",
+              values: [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.featuredProfile")}
-            </td>
+            // Sponsor job postings
+            {
+              benefit: "jobPostings",
+              values: [
+                true,
+                true,
+                true,
+                true,
+                true,
+                "byAgreement",
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.secondaryFeature")}
-            </td>
+            // Logo on team apparel
+            {
+              benefit: "teamApparel",
+              values: [
+                true,
+                true,
+                true,
+                false,
+                false,
+                "byAgreement",
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.secondaryFeature")}
-            </td>
+            // Team resume book
+            {
+              benefit: "resumeBook",
+              values: [
+                true,
+                true,
+                true,
+                false,
+                false,
+                "byAgreement",
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.logoOnly")}
-            </td>
+            // Attendance at sponsor events
+            {
+              benefit: "sponsorEvent",
+              values: [
+                true,
+                true,
+                "byAgreement",
+                false,
+                false,
+                "byAgreement",
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.logoOnly")}
-            </td>
-          </tr>
+            // Website recognition
+            {
+              benefit: "website",
+              values: [
+                "featuredProfile",
+                "featuredProfile",
+                "secondaryFeature",
+                "logoOnly",
+                "logoOnly",
+                "byAgreement",
+              ],
+            },
 
+            // Banners and competition displays
+            {
+              benefit: "banners",
+              values: [
+                "xl",
+                "large",
+                "medium",
+                "small",
+                "nameListing",
+                "byAgreement",
+              ],
+            },
 
-          {/* Banners */}
-          <tr className="bg-blue-100/70">
-            <td className="tier-label">
-              {sponsors("benefits.banners")}
-            </td>
+            // Logo on turbine
+            {
+              benefit: "turbine",
+              values: [
+                "xl",
+                "large",
+                "medium",
+                "small",
+                "byAgreement",
+                "byAgreement",
+              ],
+            },
 
-            <td className="tier-cell">
-              {sponsors("values.xlLogo")}
-            </td>
+          ].map((row) => (
+            <tr key={row.benefit}>
 
-            <td className="tier-cell">
-              {sponsors("values.largeLogo")}
-            </td>
+              {/* Benefit Label */}
+              <th
+                scope="row"
+                className="font-prata bg-[#DFEFFB] border-2 border-[#7CA4BA] px-4 py-6 text-lg md:text-xl font-normal text-[#064565]"
+              >
+                {sponsors(`benefits.${row.benefit}`)}
 
-            <td className="tier-cell">
-              {sponsors("values.mediumLogo")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.smallLogo")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.nameListing")}
-            </td>
-          </tr>
-
-
-          {/* Logo on Turbine */}
-          <tr className="bg-blue-50">
-            <td className="tier-label">
-              {sponsors("benefits.turbine")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.xl")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.large")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.medium")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.small")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.byAgreement")}
-            </td>
-          </tr>
-
-
-          {/* Social Media */}
-          <tr className="bg-blue-100/70">
-            <td className="tier-label">
-              {sponsors("benefits.socialMedia")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.featuredVideo")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.dedicatedPost")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.dedicatedPost")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.dedicatedPost")}
-            </td>
-
-            <td className="tier-cell">
-              {sponsors("values.groupRecognition")}
-            </td>
-          </tr>
-
-
-          {/* Logo on Apparel */}
-          <tr className="bg-blue-50">
-            <td className="tier-label">
-              {sponsors("benefits.teamApparel")}
-            </td>
-
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
-
-
-          {/* Resume Book */}
-          <tr className="bg-blue-100/70">
-            <td className="tier-label">
-              {sponsors("benefits.resumeBook")}
-            </td>
-
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
+                {row.benefit === "sponsorEvent" && (
+                  <sup className="font-prata">1</sup>
+                )}
+              </th>
 
 
-          {/* Project Sponsor Recognition */}
-          <tr className="bg-blue-50">
-            <td className="tier-label">
-              {sponsors("benefits.projectSponsor")}
-              <sup>2</sup>
-            </td>
+              {/* Benefit Values */}
+              {row.values.map((value, index) => (
+                <td
+                  key={index}
+                  className="font-prata bg-[#EDF6FC] border-2 border-[#7CA4BA] px-3 py-6 align-middle"
+                >
+                  {value === true ? (
 
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
+                    /* Checkmark */
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.5"
+                      className="w-12 h-12 md:w-14 md:h-14 mx-auto text-[#003B65]"
+                      aria-label={sponsors("values.included")}
+                      role="img"
+                    >
+                      <path
+                        strokeLinecap="square"
+                        strokeLinejoin="miter"
+                        d="M3 12l6 6L21 6"
+                      />
+                    </svg>
 
+                  ) : value === false ? (
 
-          {/* Workshop */}
-          <tr className="bg-blue-100/70">
-            <td className="tier-label">
-              {sponsors("benefits.workshop")}
-              <sup>3</sup>
-            </td>
+                    /* Not Included */
+                    <span
+                      className="font-prata text-3xl font-bold text-[#8DAABB]"
+                      aria-label={sponsors("values.notIncluded")}
+                    >
+                      -
+                    </span>
 
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
+                  ) : (
 
+                    /* Text Values */
+                    <span
+                      className={`font-prata text-base leading-snug ${
+                        value === "byAgreement"
+                          ? "text-[#64869C]"
+                          : "text-[#064565]"
+                      }`}
+                    >
+                      {sponsors(`values.${value}`)}
+                    </span>
 
-          {/* Speaking Slot */}
-          <tr className="bg-blue-50">
-            <td className="tier-label">
-              {sponsors("benefits.speakingSlot")}
-              <sup>3</sup>
-            </td>
+                  )}
+                </td>
+              ))}
 
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
-
-
-          {/* Naming Rights */}
-          <tr className="bg-blue-100/70">
-            <td className="tier-label">
-              {sponsors("benefits.namingRights")}
-              <sup>2</sup>
-            </td>
-
-            <td className="tier-cell text-3xl font-bold">✓</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-            <td className="tier-cell text-gray-400">—</td>
-          </tr>
-
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>
 
 
-    {/* Canadian Dollar Note */}
-    <div className="mt-3 text-sm text-gray-600">
-      {sponsors("notes.currency")}
-    </div>
+    {/* Notes */}
+    <div className="font-prata mt-4 text-sm md:text-base text-[#315B73] leading-relaxed space-y-1">
 
-
-    {/* Technical Partners */}
-    <div className="mt-6 bg-[#0B4F73] text-white px-5 md:px-7 py-6">
-
-      <h3 className="text-2xl md:text-3xl font-bold uppercase">
-        {sponsors("technical.title")}
-      </h3>
-
-      <p className="text-lg md:text-xl font-bold text-sky-300 mt-1 mb-4">
-        {sponsors("technical.subtitle")}
+      <p className="font-prata">
+        {sponsors("notes.currency")}
       </p>
 
-      <p className="text-base md:text-lg leading-relaxed">
-        {sponsors("technical.description")}
+      <p className="font-prata">
+        {sponsors("notes.flexibility")}
       </p>
 
-      <p className="text-base md:text-lg leading-relaxed">
-        {sponsors("technical.recognitionBefore")}{" "}
-
-        <span className="font-medium">
-          “{sponsors("technical.recognition")}”
-        </span>{" "}
-
-        {sponsors("technical.recognitionAfter")}
-      </p>
-
-    </div>
-
-
-    {/* Footnotes */}
-    <div className="mt-3 text-sm text-gray-600 leading-relaxed">
-
-      <p>
-        1. {sponsors("notes.report")}
-      </p>
-
-      <p>
-        2. {sponsors("notes.naming")}
-      </p>
-
-      <p>
-        3. {sponsors("notes.events")}
+      <p className="font-prata">
+        <sup>1</sup>{" "}
+        {sponsors("notes.availability")}
       </p>
 
     </div>
@@ -805,32 +773,32 @@ export default function SponsorsPage() {
 
       {/* Middle: Contact links */}
       <div className="flex flex-col items-center text-center">
-        <h3 className="text-lg font-bold text-black mb-3">
+        <h3 className="text-lg font-bold text-black mb-3 font-prata">
           {footer("contactUs")}
         </h3>
 
         <div className="flex flex-col gap-2 text-black">
           <a
             href="mailto:contact@utwind.com"
-            className="hover:text-blue-700 transition"
+            className="hover:text-blue-700 transition font-prata"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
           <a
             href="mailto:sponsorships@utwind.skule.ca"
-            className="hover:text-blue-700 transition"
+            className="hover:text-blue-700 transition font-prata"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
           <a
             href="mailto:operations@utwind.skule.ca"
-            className="hover:text-blue-700 transition"
+            className="hover:text-blue-700 transition font-prata"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>
@@ -842,7 +810,7 @@ export default function SponsorsPage() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="UTWind Instagram"
-            className="text-black hover:text-blue-700 transition"
+            className="text-black hover:text-blue-700 transition font-prata"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -859,7 +827,7 @@ export default function SponsorsPage() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="UTWind LinkedIn"
-            className="text-black hover:text-blue-700 transition"
+            className="text-black hover:text-blue-700 transition font-prata"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -867,7 +835,7 @@ export default function SponsorsPage() {
               fill="currentColor"
               className="w-7 h-7"
             >
-              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.32 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.1 20.45H3.54V9H7.1v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z" />
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.32 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.1 20.45H3.54V9H7.1v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1。77-.77 1。77-1。72V1。72C24 .77 23。21 0 22。23 0z" />
             </svg>
           </a>
         </div>
@@ -875,7 +843,7 @@ export default function SponsorsPage() {
 
       {/* Right: Copyright */}
       <div className="flex justify-center md:justify-end">
-        <p className="text-sm text-black">
+        <p className="text-sm text-black font-prata">
           &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
         </p>
       </div>

@@ -199,11 +199,11 @@ export default function GalleryPage() {
                       className="h-10 w-auto"
                       priority
                     />
-                    <span className="text-2xl font-bold text-blue-600 font-racing">UTWind</span>
+                    <span className="text-2xl font-bold text-blue-900 font-prata">UTWind</span>
                   </Link>
         
                   {/* desktop links */}
-                  <div className="hidden md:flex space-x-6 items-center">
+                  <div className="hidden md:flex space-x-6 items-center font-prata text-lg">
                     <Link href="/" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("home")}</Link>
                     <Link href="/competition" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("competition")}</Link>
                     <Link href="/team" className="px-4 py-2 rounded-lg hover:bg-gray-200 transition">{nav("team")}</Link>
@@ -245,7 +245,7 @@ export default function GalleryPage() {
                 </div>
         
                 {/* mobile dropdown */}
-                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 ${mobileOpen ? "flex" : "hidden"}`}>
+                <div className={`md:hidden flex-col items-center bg-white shadow-md space-y-4 py-4 font-prata ${mobileOpen ? "flex" : "hidden"}`}>
                   <Link href="/" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("home")}</Link>
                   <Link href="/competition" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("competition")}</Link>
                   <Link href="/team" className="hover:text-blue-600 transition" onClick={() => setMobileOpen(false)}>{nav("team")}</Link>
@@ -262,11 +262,11 @@ export default function GalleryPage() {
 
       {/* Header */}
       <section className="px-6 pt-20 pb-12 text-center">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 text-blue-900">
+        <h1 className="text-5xl md:text-7xl font-bold font-prata mb-6 text-blue-900">
           {gallery("title")}
         </h1>
 
-        <p className="mx-auto max-w-3xl text-lg md:text-2xl text-gray-600">
+        <p className="mx-auto max-w-3xl text-lg md:text-2xl font-prata text-gray-600">
           {gallery("description")}
         </p>
       </section>
@@ -277,7 +277,7 @@ export default function GalleryPage() {
           {galleryYears.map((yearGroup) => (
             <div key={yearGroup.year} data-aos="fade-up">
                 <div className="mb-12 flex items-center gap-4">
-                <h2 className="text-4xl md:text-5xl font-bold text-blue-900">
+                <h2 className="text-4xl md:text-5xl font-bold font-prata text-blue-900">
                     {yearGroup.year}
                 </h2>
                 <div className="h-px flex-1 bg-blue-200"></div>
@@ -286,7 +286,7 @@ export default function GalleryPage() {
                 <div className="space-y-20">
                 {yearGroup.categories.map((category) => (
                     <div key={`${yearGroup.year}-${category.titleKey}`} data-aos="fade-up">
-                    <h3 className="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+                    <h3 className="text-2xl md:text-3xl font-bold font-prata text-gray-800 mb-6">
                         {gallery(`categories.${category.titleKey}`)}
                     </h3>
 
@@ -407,7 +407,7 @@ export default function GalleryPage() {
             href="mailto:contact@utwind.com"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("generalInquiries")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("generalInquiries")}</span>{" "}
             contact@utwind.com
           </a>
 
@@ -415,7 +415,7 @@ export default function GalleryPage() {
             href="mailto:sponsorships@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("sponsorships")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("sponsorships")}</span>{" "}
             sponsorships@utwind.skule.ca
           </a>
 
@@ -423,7 +423,7 @@ export default function GalleryPage() {
             href="mailto:operations@utwind.skule.ca"
             className="hover:text-blue-700 transition"
           >
-            <span className="font-semibold">{footer("operations")}:</span>{" "}
+            <span className="font-semibold font-prata">{footer("operations")}</span>{" "}
             operations@utwind.skule.ca
           </a>
         </div>
@@ -468,7 +468,7 @@ export default function GalleryPage() {
 
       {/* Right: Copyright */}
       <div className="flex justify-center md:justify-end">
-        <p className="text-sm text-black">
+        <p className="text-sm text-black font-prata">
           &copy; {new Date().getFullYear()} UTWind. {footer("rightsReserved")}
         </p>
       </div>
